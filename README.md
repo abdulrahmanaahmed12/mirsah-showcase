@@ -13,7 +13,7 @@ Official quarterly figures from [data.gov.bh](https://www.data.gov.bh), shown as
 - Save or share a picture card of the total, a country or an industry
 - Add it to the home screen; opens without a connection with the last saved figures
 - Arabic and English, phone and laptop
-- Checks the source every day
+- Set to check the source daily; if the source looks wrong, the old figures stay
 - Built with plain HTML, CSS and JavaScript
 
 The figures are the investment stock held in Bahrain, not yearly inflows. Source and licence: Bahrain Open Government Data License, see the site's source page.
