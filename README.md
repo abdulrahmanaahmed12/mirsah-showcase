@@ -9,6 +9,7 @@ Official quarterly figures from [data.gov.bh](https://www.data.gov.bh), shown as
 - Total, countries and industries, with a chart and a short note on how to read it
 - Compare up to four countries or industries
 - A table of every period, CSV download, share and print
+- Save or share a picture card of the total, a country or an industry
 - Add it to the home screen; opens without a connection with the last saved figures
 - Arabic and English, phone and laptop
 - Checks the source every day
@@ -22,6 +23,8 @@ The figures are the investment stock held in Bahrain, not yearly inflows. Source
 ![Compare](shots/laptop-compare.png)
 
 <p><img src="shots/phone-overview.png" width="260"> <img src="shots/phone-countries.png" width="260"> <img src="shots/phone-country.png" width="260"> <img src="shots/phone-compare.png" width="260"></p>
+
+<p><img src="shots/card-en.png" width="340"> <img src="shots/card-ar.png" width="340"></p>
 
 ## بالعربي
 
