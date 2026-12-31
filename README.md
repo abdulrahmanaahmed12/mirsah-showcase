@@ -9,6 +9,7 @@ Official quarterly figures from [data.gov.bh](https://www.data.gov.bh), shown as
 - Total, countries and industries, with a chart and a short note on how to read it
 - Compare up to four countries or industries
 - A table of every period, CSV download, share and print
+- Add it to the home screen; opens without a connection with the last saved figures
 - Arabic and English, phone and laptop
 - Checks the source every day
 - Built with plain HTML, CSS and JavaScript
