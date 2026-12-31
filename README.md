@@ -7,6 +7,7 @@ Foreign direct investment in Bahrain, by country and industry.
 Official quarterly figures from [data.gov.bh](https://www.data.gov.bh), shown as totals, rankings and comparisons you can read on a phone.
 
 - Total, countries and industries, with a chart and a short note on how to read it
+- The total as a share of GDP, for matching quarters
 - Compare up to four countries or industries
 - A table of every period, CSV download, share and print
 - Save or share a picture card of the total, a country or an industry
